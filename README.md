@@ -36,6 +36,7 @@ const ashish = {
     skills: [
         "HTML",
         "CSS",
+        "Java Script",
         "Python",
         "Git & GitHub",
         "Figma",
